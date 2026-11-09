@@ -15,9 +15,10 @@ add_list firewall.@zone[1].network='wan_6'
 commit firewall
 EOF
 
-# 1.2 预置 LuCI 默认主题为经典 Argon 主题
+# 1.2 预置 LuCI 默认主题为 Vantage 主题（并注册主题列表）
 uci -q batch <<EOF
-set luci.main.mediaurlbase='/luci-static/argon'
+set luci.themes.Vantage='/luci-static/vantage'
+set luci.main.mediaurlbase='/luci-static/vantage'
 commit luci
 EOF
 
