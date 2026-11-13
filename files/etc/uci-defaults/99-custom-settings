@@ -143,7 +143,7 @@ set momo.procd.env_go_mem_limit='128MiB'
 set momo.log.scheduled_clear='1'
 set momo.log.scheduled_clear_size_limit='1'
 set momo.log.scheduled_clear_size_limit_unit='MB'
-set momo.log.scheduled_clear_cron='*/5 * * * *'
+set momo.log.scheduled_clear_cron='0 * * * *'
 set momo.config.scheduled_restart='1'
 set momo.config.scheduled_restart_cron='0 4 * * *'
 commit momo
