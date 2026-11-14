@@ -20,6 +20,7 @@ add_list firewall.@zone[1].network='wan_6'
 commit firewall
 EOF
 
+
 # 1.2 预置 LuCI 默认主题为 Vantage 主题（并注册主题列表）
 uci -q batch <<EOF
 set luci.themes.Vantage='/luci-static/vantage'
@@ -128,6 +129,7 @@ if [ -f /etc/config/udpxy ]; then
     uci -q set udpxy.@udpxy[0].disabled='1'
     uci -q commit udpxy
 fi
+
 
 # 3. 禁用系统自带独立 sing-box 服务自启（由 momo 独占调度管理，彻底杜绝双进程冲突与端口争抢）
 if [ -f /etc/init.d/sing-box ]; then
